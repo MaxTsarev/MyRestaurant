@@ -1,0 +1,99 @@
+# IDE и редакторы
+
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+
+# Backend (Spring Boot / Java / Maven)
+
+backend/target/
+backend/*.log
+backend/logs/
+
+
+#Артефакты сборки
+
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+
+# Spring Boot
+
+application.properties
+
+
+# Frontend (Vite / React / Node)
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/build/
+frontend/*.log
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+
+# Секреты и переменные окружения
+
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+.secrets/
+
+
+# Базы данных (локальные файлы)
+
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.dbsqlite
+
+
+# Логи
+
+*.log
+logs/
+*.pid
+*.seed
+
+
+# OS метаданные
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# Временные файлы
+
+*.tmp
+*.temp
+*.cache
+*.swp
+*.swo
+*~
+
+
+# Docker (локальные файлы, не Git)
+
+*.dockerignore
+!.dockerignore
+
+
+# Другое
+
+*.zip
+*.tar.gz
+*.rar
+.ftpconfig
